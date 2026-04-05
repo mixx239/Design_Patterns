@@ -1,0 +1,11 @@
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.AssemblyInfoInputs.cache
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.AssemblyInfo.cs
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.csproj.CoreCompileInputs.cache
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\bin\Debug\net9.0\Lab1.deps.json
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\bin\Debug\net9.0\Lab1.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\bin\Debug\net9.0\Lab1.pdb
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\refint\Lab1.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\Lab1.pdb
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab1\obj\Debug\net9.0\ref\Lab1.dll

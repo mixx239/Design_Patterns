@@ -1,0 +1,11 @@
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.AssemblyInfoInputs.cache
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.AssemblyInfo.cs
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.csproj.CoreCompileInputs.cache
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\bin\Debug\net9.0\Lab4.Core.deps.json
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\bin\Debug\net9.0\Lab4.Core.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\bin\Debug\net9.0\Lab4.Core.pdb
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\refint\Lab4.Core.dll
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\Lab4.Core.pdb
+C:\Users\MB\NotCode\CV\DesignPatterns\src\Lab4\Core\obj\Debug\net9.0\ref\Lab4.Core.dll
